@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turnbook – Privacy policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;600&display=swap">
+<style>
+/* VOICE: formal, plain, calm – a policy people can actually read
+   IDEA: a well-set printed notice from a careful small publisher
+   PICTURE: a one-glance summary of what stays on the phone and what leaves it
+   COLOUR and TYPE: white and near-black, one navy accent; Source Serif 4 headings, Inter body
+   LAYOUT: single column, summary first, then numbered-free sections under plain headings */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10161f);--ink:light-dark(#141a24,#e8ecf2);--muted:light-dark(#4b5563,#a9b3c1);--rule:light-dark(#d9dee6,#2a3341);--acc:light-dark(#13294b,#9db8e6);--panel:light-dark(#f3f5f8,#18202c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 64px}
+h1{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:clamp(32px,5vw,44px);line-height:1.08;margin:0;text-wrap:balance}
+h2{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;margin:40px 0 8px;color:var(--acc)}
+p,li{text-wrap:pretty}
+.meta{color:var(--muted);margin-top:10px;font-size:15px}
+.sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:28px 0 8px}
+.box{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:18px 20px}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--rule)}
+th{font-weight:600}
+a{color:var(--acc)}
+.foot{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+@media(max-width:600px){.sum{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<h1>Turnbook privacy policy</h1>
+<p class="meta">Effective 2 December 2026 · Applies to the Turnbook app for Android, including its Driver's, Guard's, Signaller's and other role logbooks</p>
+
+<p>Turnbook is a personal record for railway staff. It is built so that your records stay on your own phone. There is no account to create, and the app sends nothing to us unless you choose to send feedback.</p>
+
+<div class="sum">
+<div class="box">
+<h3>Stays on your phone</h3>
+<ul>
+<li>Duties, journeys, units, defects and mileage</li>
+<li>Job cards, depot links and time statements you load</li>
+<li>Shift swaps, discrepancies and settings</li>
+<li>Photos of a depot link, read on the phone itself</li>
+</ul>
+</div>
+<div class="box">
+<h3>Leaves your phone only if you choose</h3>
+<ul>
+<li>Feedback you send from the app</li>
+<li>Backups and exports you save or share</li>
+<li>Calendar entries, in the calendar you pick</li>
+</ul>
+</div>
+</div>
+
+<h2>Who is responsible</h2>
+<p>Turnbook is provided by Turnbook Ltd ("we"), a company registered in England and Wales, company number [COMPANY NUMBER]. For any question about this policy or your data, contact us at <a href="mailto:support@turnbookapp.co.uk">support@turnbookapp.co.uk</a> or use <b>More → Send feedback</b> in the app.</p>
+
+<h2>Information kept on your phone</h2>
+<p>Everything you record in the app is stored in the app's private storage on your phone. This includes your profile (name, operator, depot, grade and traction), your duties and journeys, unit numbers, defects, mileage, timesheet results, shift swaps and any job cards, links or time statements you load. We cannot see any of it, and it is not sent to us or to anyone else.</p>
+<p>When you load a depot link, the app keeps only your own name from it. Other drivers' names are discarded; only line numbers and duties are kept so your weekly rotation can be worked out.</p>
+<p>If you photograph a paper link, the text is read on your phone using Google's on-device text recognition. The photo is not uploaded.</p>
+<p>If you turn on the app lock, your PIN is stored only as a scrambled (salted and hashed) value. Fingerprint or face unlock is handled by Android; the app never receives your fingerprint or face data.</p>
+
+<h2>Information that leaves your phone</h2>
+<table class="stack">
+<thead><tr><th>What</th><th>When</th><th>Where it goes</th></tr></thead>
+<tbody>
+<tr><td>Feedback: category, your message, app version, Android version and your depot code; your name only if you tick to include it</td><td>Only when you send feedback</td><td>Our feedback database on Google Firebase (Cloud Firestore), sent encrypted. Read only by the app's administrators.</td></tr>
+<tr><td>Calendar entries: turn number, booked times and finishing location</td><td>Only if you connect a calendar and turn on updates</td><td>The calendar on your phone that you choose. If that is a Google calendar, Android syncs it with your Google account under Google's own terms.</td></tr>
+<tr><td>Backups and exports</td><td>Only when you save or share one, plus a daily automatic backup on your phone</td><td>Your phone's Documents folder, or wherever you choose to share it.</td></tr>
+</tbody>
+</table>
+<p>We do not sell your data, show advertising, use analytics or tracking, or share data with third parties for their own use.</p>
+
+<h2>Why we use feedback</h2>
+<p>Feedback is used only to fix problems and improve the app. It is kept until the issue is dealt with and for no longer than 24 months. You can ask us to delete feedback you sent at any time (see below).</p>
+
+<h2>Permissions the app asks for</h2>
+<ul>
+<li><b>Calendar</b> – to write your duties to, and read roster entries from, the calendar you pick. Optional.</li>
+<li><b>Camera and photos</b> – only when you choose to scan a paper link. Optional.</li>
+<li><b>Biometrics</b> – only if you turn on the app lock with fingerprint or face.</li>
+<li><b>Internet</b> – used only to send feedback.</li>
+</ul>
+
+<h2>Your choices and rights</h2>
+<ul>
+<li><b>Delete everything:</b> More → Privacy and about → Delete all my data removes every record, setting and saved file from the app. Uninstalling the app also removes its data (backups you saved to Documents stay until you delete them).</li>
+<li><b>Feedback you sent:</b> contact us to see or delete it. Anonymous feedback cannot be linked to you, so tell us roughly when you sent it and what it said.</li>
+<li>Under UK data protection law you can ask to access, correct or delete your personal data, and you can complain to the Information Commissioner's Office (ico.org.uk).</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is intended for working train drivers and is not directed at children under 16.</p>
+
+<h2>Important</h2>
+<p>Turnbook is not an official company, safety, fitness-for-duty or compliance system, and is not endorsed by any train operator, Network Rail or trade union. Job cards, links and time statements belong to your employer: only load documents you are allowed to keep.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, we will update this page and the date above, and tell you in the app if the change is significant.</p>
+
+<p class="foot">Turnbook · Privacy policy · Effective 2 December 2026</p>
+</main>
+</body>
+</html>

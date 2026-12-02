@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turnbook – the logbook for rail staff</title>
+<meta name="description" content="Turnbook is a personal logbook app for train drivers and rail staff in Great Britain: duties, rosters, timesheets and mileage, kept on your own phone.">
+<style>
+:root{--navy:#13294B;--ink:#0D1C32;--amber:#F2A900;--teal:#0F7A7C;--red:#C8452A;--paper:#F6F4EF;--muted:#4A5568}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:var(--teal)}a:hover{color:var(--navy)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding-top:56px;padding-bottom:88px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+.brand svg{flex:none}
+h1{font-size:clamp(40px,8vw,72px);line-height:1;margin:40px 0 16px;letter-spacing:-.02em}
+.lead{font-size:clamp(18px,2.6vw,22px);max-width:560px;color:#DCE4F2;margin:0}
+.badge{display:inline-block;margin-top:28px;background:var(--amber);color:var(--navy);font-weight:700;padding:10px 18px;border-radius:999px}
+.stripes{position:absolute;left:0;right:0;bottom:0}
+.stripes div{height:10px}
+section{padding:56px 0}
+h2{font-size:30px;margin:0 0 8px;color:var(--navy)}
+.sub{color:var(--muted);margin:0 0 28px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border-radius:14px;padding:20px 22px;box-shadow:0 1px 0 #E3DCCC}
+.card h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.roles span{background:#fff;border:1px solid #D6D0C2;border-radius:999px;padding:8px 14px;font-size:15px}
+.note{background:#fff;border-left:0;border-radius:14px;padding:22px;font-size:15px;color:var(--muted)}
+.note strong{color:var(--ink)}
+footer{background:var(--navy);color:#C3CEE0;font-size:14px;padding:32px 0}
+footer a{color:#fff}
+footer .row{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<div class="brand">
+<svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#F2A900"/><path d="M12 27h16M14 27l3-14h6l3 14M17 20h6" stroke="#13294B" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+Turnbook
+</div>
+<h1>Turnbook</h1>
+<p class="lead">The personal logbook for train drivers and rail staff. Your duties, roster, timesheets and mileage, kept in your pocket.</p>
+<span class="badge">Now in testing · Android</span>
+</div>
+<div class="stripes" aria-hidden="true"><div style="background:#F2A900"></div><div style="background:#0F8B8D"></div><div style="background:#E4572E"></div></div>
+</header>
+
+<main>
+<section>
+<div class="wrap">
+<h2>Everything about your working life, in one place</h2>
+<p class="sub">Choose your role when you set up, and Turnbook becomes your Driver's Logbook, Guard's Logbook, Signaller's Logbook or Station Logbook.</p>
+<div class="grid">
+<div class="card"><h3>Record duties in seconds</h3><p>Turns, shifts, booking on and off, overtime, rest-day working and notes.</p></div>
+<div class="card"><h3>Your roster, read for you</h3><p>Load your depot link or roster from a file or a photo. Turnbook finds your line and fills in the weeks ahead.</p></div>
+<div class="card"><h3>Google Calendar, colour-coded</h3><p>Every duty in your phone's calendar, with earlies and lates in different colours.</p></div>
+<div class="card"><h3>Check every timesheet</h3><p>Compare your time statement with what you worked, day by day, and keep a record of anything you're owed.</p></div>
+<div class="card"><h3>Mileage across Britain</h3><p>Career, yearly and weekly driving mileage, worked out along the routes you drive.</p></div>
+<div class="card"><h3>Reports</h3><p>PDF and Excel summaries of duties, hours and mileage for any period.</p></div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<h2>Made for rail staff</h2>
+<div class="roles"><span>Drivers</span><span>Trainee drivers</span><span>Guards and conductors</span><span>Signallers</span><span>Station staff</span><span>Platform and dispatch staff</span><span>Shunters</span></div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<h2>Private by design</h2>
+<div class="grid">
+<div class="card"><h3>Stays on your phone</h3><p>No account and no server. Your records never leave your phone unless you choose to share them.</p></div>
+<div class="card"><h3>Locked and backed up</h3><p>Fingerprint or PIN lock, and a daily backup saved to your phone's Documents folder.</p></div>
+</div>
+<p style="margin-top:20px"><a href="privacy.html">Read the privacy policy</a></p>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<div class="note"><strong>A personal record, not an official one.</strong> Never use Turnbook while driving or while a train is under your control. Your employer's systems, notices and instructions always take priority. Turnbook is not endorsed by any train operator, Network Rail or trade union.</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap row">
+<div>Turnbook · <a href="mailto:support@turnbookapp.co.uk">support@turnbookapp.co.uk</a></div>
+<div><a href="privacy.html">Privacy policy</a></div>
+<div>Route distances contain Network Rail data, used under licence. Network Rail does not endorse Turnbook.</div>
+</div>
+</footer>
+</body>
+</html>
