@@ -29,6 +29,9 @@ h2{font-size:30px;margin:0 0 8px;color:var(--navy)}
 .card p{margin:0;color:var(--muted);font-size:15px}
 .roles{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 .roles span{background:#fff;border:1px solid #D6D0C2;border-radius:999px;padding:8px 14px;font-size:15px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}.shots img{width:220px;height:auto;border-radius:14px;flex:none;scroll-snap-align:start}
+.price{background:#fff;border-radius:14px;padding:26px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}.price b{font-size:40px;color:var(--navy)}
+details{background:#fff;border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{font-weight:600;cursor:pointer;color:var(--navy)}details p{margin:10px 0 0;color:var(--muted);font-size:15px}
 .note{background:#fff;border-left:0;border-radius:14px;padding:22px;font-size:15px;color:var(--muted)}
 .note strong{color:var(--ink)}
 footer{background:var(--navy);color:#C3CEE0;font-size:14px;padding:32px 0}
@@ -45,7 +48,7 @@ Turnbook
 </div>
 <h1>Turnbook</h1>
 <p class="lead">The personal logbook for train drivers and rail staff. Your duties, roster, timesheets and mileage, kept in your pocket.</p>
-<span class="badge">Now in testing · Android</span>
+<span class="badge">Coming to Google Play · January 2027</span>
 </div>
 <div class="stripes" aria-hidden="true"><div style="background:#F2A900"></div><div style="background:#0F8B8D"></div><div style="background:#E4572E"></div></div>
 </header>
@@ -62,6 +65,26 @@ Turnbook
 <div class="card"><h3>Check every timesheet</h3><p>Compare your time statement with what you worked, day by day, and keep a record of anything you're owed.</p></div>
 <div class="card"><h3>Mileage across Britain</h3><p>Career, yearly and weekly driving mileage, worked out along the routes you drive.</p></div>
 <div class="card"><h3>Reports</h3><p>PDF and Excel summaries of duties, hours and mileage for any period.</p></div>
+<div class="card"><h3>Your job cards, your workings</h3><p>Upload your own job card PDFs and every turn fills in its trains, times and mileage.</p></div>
+<div class="card"><h3>Rest and hours checked</h3><p>A warning before a rest period gets too short or your hours run over your limits.</p></div>
+<div class="card"><h3>Units and fleet</h3><p>Note the units you work and see how much of your fleet you've had.</p></div>
+<div class="card"><h3>Available rest days</h3><p>Mark rest days you're free for overtime or volunteering, in their own colour.</p></div>
+<div class="card"><h3>Heritage railways</h3><p>Volunteer turns at a heritage railway, kept separate from the main line.</p></div>
+<div class="card"><h3>Reminders for guards</h3><p>A quiet buzz before the stop where an assisted passenger needs to get off.</p></div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<h2>See it in action</h2>
+<div class="shots">
+<img src="img/7-dashboard.jpg" alt="Dashboard with mileage totals and rest until next duty" loading="lazy">
+<img src="img/2-duty.jpg" alt="A logged turn with its trains and mileage" loading="lazy">
+<img src="img/3-calendar.jpg" alt="Calendar of turns, rest days and leave" loading="lazy">
+<img src="img/6-mileage.jpg" alt="Monthly mileage log" loading="lazy">
+<img src="img/5-reports.jpg" alt="Reports screen" loading="lazy">
+<img src="img/8-heritage.jpg" alt="A heritage railway signalling duty" loading="lazy">
 </div>
 </div>
 </section>
@@ -81,6 +104,25 @@ Turnbook
 <div class="card"><h3>Locked and backed up</h3><p>Fingerprint or PIN lock, and a daily backup saved to your phone's Documents folder.</p></div>
 </div>
 <p style="margin-top:20px"><a href="privacy.html">Read the privacy policy</a></p>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<h2>Price</h2>
+<div class="price"><b>£14.99 a year</b><span>Paid through Google Play. Cancel any time in the Play Store.</span></div>
+</div>
+</section>
+
+<section style="padding-top:0" id="help">
+<div class="wrap">
+<h2>Help and questions</h2>
+<details><summary>When can I get it?</summary><p>Turnbook is coming to Google Play in January 2027. An iPhone version is planned for the spring.</p></details>
+<details><summary>Are job cards included?</summary><p>No. Each person uploads their own job card PDFs, normally when a new timetable starts. Go to More › Driving turns (Turns for guards).</p></details>
+<details><summary>Can my employer see my records?</summary><p>No. Your records are kept on your phone, not on a server. Nobody else sees them unless you share a report or a backup yourself.</p></details>
+<details><summary>I've got a new phone. How do I move my records?</summary><p>Turnbook saves a backup to your phone's Documents folder. Copy the backup file to your new phone, then restore it from More › Backup and export in Turnbook.</p></details>
+<details><summary>How do I cancel my subscription?</summary><p>Open the Play Store, tap your profile picture, then Payments and subscriptions › Subscriptions › Turnbook › Cancel. You keep access until the end of the year you've paid for.</p></details>
+<details><summary>Something isn't right, or I've got an idea</summary><p>Email <a href="mailto:support@turnbookapp.co.uk">support@turnbookapp.co.uk</a>. Every message is read, and suggestions go into future updates.</p></details>
 </div>
 </section>
 
