@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turnbook – Delete your data</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;600&display=swap">
+<style>
+/* VOICE: formal, plain, calm – a policy people can actually read
+   IDEA: a well-set printed notice from a careful small publisher
+   PICTURE: a one-glance summary of what stays on the phone and what leaves it
+   COLOUR and TYPE: white and near-black, one navy accent; Source Serif 4 headings, Inter body
+   LAYOUT: single column, summary first, then numbered-free sections under plain headings */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10161f);--ink:light-dark(#141a24,#e8ecf2);--muted:light-dark(#4b5563,#a9b3c1);--rule:light-dark(#d9dee6,#2a3341);--acc:light-dark(#13294b,#9db8e6);--panel:light-dark(#f3f5f8,#18202c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 64px}
+h1{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:clamp(32px,5vw,44px);line-height:1.08;margin:0;text-wrap:balance}
+h2{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;margin:40px 0 8px;color:var(--acc)}
+p,li{text-wrap:pretty}
+.meta{color:var(--muted);margin-top:10px;font-size:15px}
+.sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:28px 0 8px}
+.box{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:18px 20px}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--rule)}
+th{font-weight:600}
+a{color:var(--acc)}
+.foot{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+@media(max-width:600px){.sum{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main style="max-width:760px;margin:0 auto;padding:32px 20px">
+<p><a href="index.html">Turnbook</a></p>
+<h1>Delete your Turnbook data</h1>
+<p>Turnbook is made by Turnbook Ltd. This page explains how to have your data deleted.</p>
+
+<h2>Records on your phone</h2>
+<p>Your duties, turns, mileage, units, timesheets and notes are kept only on your own phone. Turnbook Ltd never receives them. To delete them, uninstall Turnbook, and delete any backup files you saved, for example in Documents › Turnbook.</p>
+
+<h2>Data held by Turnbook Ltd</h2>
+<p>Turnbook Ltd holds only:</p>
+<ul>
+<li>feedback messages you chose to send, with your name and email if you added them</li>
+<li>your colleague code, with a subscription reference and a random install reference, if you used colleague codes</li>
+</ul>
+
+<h2>How to ask for deletion</h2>
+<ol>
+<li>Email <a href="mailto:support@turnbookapp.co.uk?subject=Delete%20my%20Turnbook%20data">support@turnbookapp.co.uk</a> with the subject <strong>Delete my Turnbook data</strong>.</li>
+<li>Send it from the email address you used for feedback, or include your colleague code (shown in More › Subscription and referrals), so we can find your data.</li>
+<li>We delete everything listed above within 30 days and reply to confirm.</li>
+</ol>
+
+<h2>What is kept</h2>
+<p>Google Play keeps its own record of your subscription payments under Google's privacy policy. Turnbook Ltd keeps no other copy. Cancelling a subscription is done in the Play Store, not by deleting data.</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
