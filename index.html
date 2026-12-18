@@ -18,6 +18,9 @@ header.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
 h1{font-size:clamp(40px,8vw,72px);line-height:1;margin:40px 0 16px;letter-spacing:-.02em}
 .lead{font-size:clamp(18px,2.6vw,22px);max-width:560px;color:#DCE4F2;margin:0}
 .badge{display:inline-block;margin-top:28px;background:var(--amber);color:var(--navy);font-weight:700;padding:10px 18px;border-radius:999px}
+.play{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:#000;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;border:1px solid #fff}
+.play:hover{color:var(--amber)}
+.play[hidden]{display:none}
 .stripes{position:absolute;left:0;right:0;bottom:0}
 .stripes div{height:10px}
 section{padding:56px 0}
@@ -48,7 +51,9 @@ Turnbook
 </div>
 <h1>Turnbook</h1>
 <p class="lead">The personal logbook for train drivers and rail staff. Your duties, roster, timesheets and mileage, kept in your pocket.</p>
-<span class="badge">Coming to Google Play · January 2027</span>
+<!-- LAUNCH DAY: remove "hidden" from the Play link and delete the badge line. -->
+<span class="badge" id="soon">Coming soon to Google Play</span>
+<a class="play" id="get" hidden href="https://play.google.com/store/apps/details?id=uk.co.turnbook.app"><svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M1 1l12 11L1 23z" fill="#34A853"/><path d="M1 1l16 9-4 2z" fill="#FBBC04"/><path d="M1 23l16-9-4-2z" fill="#EA4335"/><path d="M17 10l4 2-4 2-4-2z" fill="#4285F4"/></svg>Get it on Google Play</a>
 </div>
 <div class="stripes" aria-hidden="true"><div style="background:#F2A900"></div><div style="background:#0F8B8D"></div><div style="background:#E4572E"></div></div>
 </header>
@@ -70,7 +75,9 @@ Turnbook
 <div class="card"><h3>Units and fleet</h3><p>Note the units you work and see how much of your fleet you've had.</p></div>
 <div class="card"><h3>Available rest days</h3><p>Mark rest days you're free for overtime or volunteering, in their own colour.</p></div>
 <div class="card"><h3>Heritage railways</h3><p>Volunteer turns at a heritage railway, kept separate from the main line.</p></div>
-<div class="card"><h3>Live train times</h3><p>Tap once and your actual departure and arrival fill in from National Rail live running.</p></div>
+<div class="card"><h3>Live train times</h3><p>Your actual departure and arrival fill in from National Rail live running, with where you lost time, ready for a delay report.</p></div>
+<div class="card"><h3>Empty stock and freight too</h3><p>Times for ECS, light engines and freight come from Network Rail, and can be filled in for four days after.</p></div>
+<div class="card"><h3>Planned units</h3><p>The units planned for your train, from Network Rail's allocation plan. One tap to use them, and what you type always wins.</p></div>
 <div class="card"><h3>Reminders for guards</h3><p>A quiet buzz before the stop where an assisted passenger needs to get off, and it waits if the train is late.</p></div>
 </div>
 </div>
@@ -101,7 +108,7 @@ Turnbook
 <div class="wrap">
 <h2>Private by design</h2>
 <div class="grid">
-<div class="card"><h3>Stays on your phone</h3><p>No account. Your records never leave your phone unless you choose to share them. Live train times send only station codes and a booked time.</p></div>
+<div class="card"><h3>Stays on your phone</h3><p>No account. Your records never leave your phone unless you choose to share them. Live times and planned units send only the train's headcode, stations and booked time.</p></div>
 <div class="card"><h3>Locked and backed up</h3><p>Fingerprint or PIN lock, and a daily backup saved to your phone's Documents folder.</p></div>
 </div>
 <p style="margin-top:20px"><a href="privacy.html">Read the privacy policy</a></p>
@@ -118,11 +125,12 @@ Turnbook
 <section style="padding-top:0" id="help">
 <div class="wrap">
 <h2>Help and questions</h2>
-<details><summary>When can I get it?</summary><p>Turnbook is coming to Google Play in January 2027. An iPhone version is planned for the spring.</p></details>
+<details><summary>When can I get it?</summary><p>Turnbook is coming very soon to Google Play. An iPhone version is planned for 2027.</p></details>
 <details><summary>Are job cards included?</summary><p>No. Each person uploads their own job card PDFs, normally when a new timetable starts. Go to More › Driving turns (Turns for guards).</p></details>
 <details><summary>Can my employer see my records?</summary><p>No. Your records are kept on your phone, not on a server. Nobody else sees them unless you share a report or a backup yourself.</p></details>
 <details><summary>I've got a new phone. How do I move my records?</summary><p>Turnbook saves a backup to your phone's Documents folder. Copy the backup file to your new phone, then restore it from More › Backup and export in Turnbook.</p></details>
 <details><summary>How do I cancel my subscription?</summary><p>Open the Play Store, tap your profile picture, then Payments and subscriptions › Subscriptions › Turnbook › Cancel. You keep access until the end of the year you've paid for.</p></details>
+<p><a href="help.html">More help: setting up, job cards, live times, backups and your subscription</a></p>
 <details><summary>Something isn't right, or I've got an idea</summary><p>Email <a href="mailto:support@turnbookapp.co.uk">support@turnbookapp.co.uk</a>. Every message is read, and suggestions go into future updates.</p></details>
 </div>
 </section>
@@ -137,11 +145,12 @@ Turnbook
 <footer>
 <div class="wrap row">
 <div>Turnbook Ltd · Registered in England and Wales, company number 17614293 · <a href="mailto:support@turnbookapp.co.uk">support@turnbookapp.co.uk</a></div>
+<div><a href="help.html">Help</a></div>
 <div><a href="privacy.html">Privacy policy</a></div>
 <div><a href="terms.html">Terms of service</a></div>
 <div>Route distances contain Network Rail data, used under licence. Network Rail does not endorse Turnbook.</div>
 </div>
-<p class="foot">Live times: National Rail.</p>
+<p class="foot">Live times: National Rail. Contains public sector information licensed under the Open Government Licence v3.0.</p>
 </footer>
 </body>
 </html>
