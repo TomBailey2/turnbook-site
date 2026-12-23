@@ -27,6 +27,9 @@ details li{margin-bottom:4px}
 .contact{background:#fff;border-radius:14px;padding:22px;margin-top:36px}
 footer{background:var(--navy);color:#C3CEE0;font-size:14px;padding:28px 0}
 footer a{color:#fff}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
+.topics a{display:block;background:#fff;border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--navy);font-weight:600}
+.topics a span{display:block;font-weight:400;color:var(--muted);font-size:14px;margin-top:4px}
 </style>
 </head>
 <body>
@@ -42,7 +45,35 @@ footer a{color:#fff}
 <main>
 <div class="wrap">
 
-<h2>Getting started</h2>
+<h2>Help topics</h2>
+<div class="topics">
+<a href="help/getting-started.html">Getting started<span>Profile, role, depot and traction</span></a>
+<a href="help/depot-link-and-roster.html">Depot link and roster<span>Load your link or roster from a file or photo</span></a>
+<a href="help/job-cards.html">Job cards<span>Import your job card PDFs once a timetable</span></a>
+<a href="help/recording-a-turn.html">Recording a turn<span>Units, booking times, reports and overtime</span></a>
+<a href="help/live-times.html">Live train times<span>Actual times filled in for you, even when late</span></a>
+<a href="help/calendar.html">Calendar and rest days<span>Your month at a glance, rest day availability</span></a>
+<a href="help/phone-calendar.html">Phone calendar<span>Your duties in Google, Samsung or Outlook calendar</span></a>
+<a href="help/dashboard.html">The Dashboard<span>Today, rest, mileage and limits at a glance</span></a>
+<a href="help/hidden-limits-check.html">Hidden limits check<span>Your hours and rest checked for you</span></a>
+<a href="help/mileage-and-logs.html">Mileage and logs<span>Driving mileage, totals and route distances</span></a>
+<a href="help/units-and-defects.html">Units and defects<span>Fleet progress, unit history and defects</span></a>
+<a href="help/route-knowledge.html">Route knowledge<span>Countdowns for each route section</span></a>
+<a href="help/timesheets.html">Timesheets<span>Check your time statement against what you worked</span></a>
+<a href="help/swaps-and-changes.html">Swaps and turn changes<span>Shift swaps, approvals and changed turns</span></a>
+<a href="help/covering-another-depot.html">Covering another depot<span>Record a turn from a card you were given</span></a>
+<a href="help/pay-day-and-leave.html">Pay day and block leave<span>Pay day countdown and your leave weeks</span></a>
+<a href="help/reports-and-career-logbook.html">Reports and career logbook<span>PDF and Excel summaries, backups and export</span></a>
+<a href="help/heritage.html">Heritage duties<span>Volunteer turns, kept separately</span></a>
+<a href="help/my-career.html">My career and changing role<span>Roles over time and other grades</span></a>
+<a href="help/appearance.html">Appearance and liveries<span>Railway liveries, dark mode, text size</span></a>
+<a href="help/privacy-and-security.html">Privacy, app lock and your data<span>What is kept, where, and how to delete it</span></a>
+<a href="help/subscription.html">Subscription and referrals<span>Free trial, price, cancelling and colleague codes</span></a>
+<a href="help/feedback.html">Sending feedback<span>Report a problem or suggest an idea</span></a>
+</div>
+
+<h2>Quick answers</h2>
+<h2 style="font-size:20px">Getting started</h2>
 <details><summary>Which phones does Turnbook work on?</summary><p>Android phones, from Google Play. An iPhone version is planned for 2027.</p></details>
 <details><summary>How do I set it up?</summary>
 <ol>
@@ -58,7 +89,7 @@ footer a{color:#fff}
 
 <h2>Day to day</h2>
 <details><summary>How do I record a turn?</summary><p>Open <b>Today</b>, or a day in the <b>Calendar</b>. The turn's trains and booked times are already there from your job cards. Add the units you worked, any trains not run as booked, reports and overtime.</p></details>
-<details><summary>How do actual train times fill in?</summary><p>For passenger trains, Turnbook fills in your actual departure and arrival from National Rail live running, by itself or when you tap <b>Fill in from live train times</b> (from 2 hours before to 2 hours after the train). For empty stock, light engines and freight (headcodes starting 0, 3, 4, 5, 6, 7 or 8) the times come from Network Rail and can be filled in for 4 days afterwards. Times you type yourself are never changed. Only the train's headcode, stations and booked time are sent to look it up.</p></details>
+<details><summary>How do actual train times fill in?</summary><p>For passenger trains, Turnbook fills in your actual departure and arrival from National Rail live running, by itself or when you tap <b>Fill in from live train times</b>. If a train runs late and drops off National Rail's boards before it arrives, the times come from Network Rail instead, for up to 4 days. For empty stock, light engines and freight (headcodes starting 0, 3, 4, 5, 6, 7 or 8) the times come from Network Rail and can be filled in for 4 days afterwards. Times you type yourself are never changed. Only the train's headcode, stations and booked time are sent to look it up.</p></details>
 <details><summary>Where did I lose time?</summary><p>Under the actual times, <b>Live running</b> shows how late the train was at each stop and where it lost time, with any delay reason. <b>Copy for report</b> copies it all, ready to paste into a delay report.</p></details>
 <details><summary>What are planned units?</summary><p>Where Network Rail's allocation plan has your train, Turnbook shows the planned units with a <b>Tap to use</b> button. It's only a suggestion, because plans change on the day: check the unit you actually have. Units you type always win.</p></details>
 <details><summary>What is the Hidden limits check?</summary><p>A personal check of your duties against the Hidden limits: 12 hours a turn, 12 hours' rest between turns (8 at the weekly changeover), 72 hours a week and 13 turns in 14 days. You can change the limits to match your company's in <b>More › Settings</b>. Your company's own limits and fatigue arrangements always come first.</p></details>
@@ -70,7 +101,7 @@ footer a{color:#fff}
 <details><summary>How do I delete my data?</summary><p><b>More › Privacy and about</b> lets you delete everything. See also <a href="delete-data.html">deleting your data</a> and the <a href="privacy.html">privacy policy</a>.</p></details>
 
 <h2>Your subscription</h2>
-<details><summary>How much does it cost?</summary><p>£14.99 a year, paid through Google Play. It renews each year until you cancel.</p></details>
+<details><summary>How much does it cost?</summary><p>New subscribers can try it free for 14 days, then it's £14.99 a year through Google Play. Cancel during the trial and you won't be charged. It renews each year until you cancel.</p></details>
 <details><summary>Can a colleague get a month free?</summary><p>Yes. Share your 6-character code from <b>More › Subscription and referrals</b>. A colleague who enters it before subscribing gets their first month free, and once they subscribe a month is added to yours.</p></details>
 <details><summary>How do I cancel?</summary><p>Open the Play Store, tap your profile picture, then <b>Payments and subscriptions › Subscriptions › Turnbook › Cancel</b>. You keep access until the end of the year you've paid for.</p></details>
 
